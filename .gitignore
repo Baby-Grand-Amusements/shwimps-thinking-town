@@ -1,0 +1,38 @@
+# Generated dependencies and standalone builds
+/node_modules/
+/dist/
+*.zip
+*.tar.gz
+*.log
+*.tmp
+
+# Local configuration and credentials
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+*.dat
+
+# Editor, system and local tooling
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+.serena/
+.codebase-memory/
+.codex/
+.cache/
+coverage/
+test-results/
+playwright-report/
+/private/
+/bundle/
+/expanded-bundle/
+/test/
+*.html.bak

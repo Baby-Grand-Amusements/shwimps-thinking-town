@@ -1,0 +1,11 @@
+{
+  "name": "shwimps-thinking-town",
+  "private": true,
+  "description": "Twelve point-and-click jobs that teach kids computer science through play.",
+  "repository": "github:dills122/shwimps-thinking-town",
+  "homepage": "https://dills122.github.io/shwimps-thinking-town/",
+  "scripts": {
+    "build": "node build.cjs",
+    "check": "node --check build.cjs && node build.cjs && node check.cjs"
+  }
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shwimp’s Thinking Town • Shwimp County Fair</title>
+<style>
+@font-face{font-family:pixel;src:url(@pixel)}
+@font-face{font-family:round;src:url(@text)}
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none}
+body{margin:0;display:grid;place-items:center;background:#142838;height:100vh;height:100dvh;overflow:hidden}
+main{position:relative;width:min(100vw,133.333vh);width:min(100vw,133.333dvh);aspect-ratio:4/3}
+canvas{display:block;width:100%;touch-action:none;-webkit-tap-highlight-color:transparent}
+input{position:absolute;left:42%;width:31%;height:6%;margin:0;accent-color:#146657;cursor:pointer}
+input:focus-visible{outline:3px solid #ad382a;outline-offset:2px}
+#music{top:49%}#effects{top:58%}
+#announce{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+</style></head>
+<body><main>
+<canvas width="1448" height="1086" aria-label="Shwimp’s Thinking Town. Press I for a guided tour, C for a hint and M for the map or to go outside. Press G to visit the County Fair, K to visit Pinecone National Park, J to visit Shwimp Harbor, B for the bakery, L for the Robot Lab or F for the factory. H opens help and volume controls.">Loading Thinking Town…</canvas>
+<input hidden id="music" type="range" aria-label="Music" value="44">
+<input hidden id="effects" type="range" aria-label="Sound effects" value="55">
+<div id="announce" role="status"></div>
+</main>
+<script>@matter</script>
+<script>const art=@assets</script>
+<script>@game</script>
+</body></html>
