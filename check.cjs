@@ -9,4 +9,7 @@ if (/@(?:game|assets|matter|pixel|text)\b/.test(html)) throw Error('Unfilled tem
 for (const name of ['square','harbor','park','fair','shwimp','theme','pixel','text']) {
   if (!html.includes('"' + name + '":"data:')) throw Error('Missing embedded asset: ' + name)
 }
+for (const file of ['NOTICE.md', 'LICENSE', 'licenses/jersey.txt', 'licenses/nunito.txt', 'licenses/matter.txt']) {
+  if (!html.includes(fs.readFileSync(file, 'utf8'))) throw Error('Missing embedded notice: ' + file)
+}
 console.log('Standalone game built and checked.')

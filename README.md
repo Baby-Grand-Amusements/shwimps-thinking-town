@@ -1,6 +1,6 @@
 # Shwimp’s Thinking Town
 
-**[Play in your browser](https://dills122.github.io/shwimps-thinking-town/)** · [Play guide](docs/play-guide.md) · [Deployment status](https://github.com/dills122/shwimps-thinking-town/actions/workflows/pages.yml)
+**[Play in your browser](https://dills122.github.io/shwimps-thinking-town/)** · [Download for offline play](https://github.com/dills122/shwimps-thinking-town/releases/latest/download/shwimps-thinking-town.html) · [Play guide](docs/play-guide.md) · [Deployment status](https://github.com/dills122/shwimps-thinking-town/actions/workflows/pages.yml)
 
 Can you get a robot to an apple, find a lost duck behind 31 doors, and keep a flying sandwich off a seagull’s head?
 
@@ -32,7 +32,9 @@ The [play guide](docs/play-guide.md) includes keyboard shortcuts, examples and q
 
 ## Offline play
 
-With Node.js 22 installed, run this command from the repository root.
+[Download shwimps-thinking-town.html](https://github.com/dills122/shwimps-thinking-town/releases/latest/download/shwimps-thinking-town.html) and open it in a modern desktop browser. All four neighborhoods, the soundtrack and the illustrations are in the file.
+
+To build your own copy with Node.js 22, run this command from the repository root.
 
 ```sh
 node build.cjs
@@ -46,7 +48,7 @@ Open `dist/index.html` in a modern browser. You can copy this one file to anothe
 - `src/guide.js` contains the guided tours and toolbar. `src/square.js` handles the map and Town Square discoveries.
 - `src/bakery.js` and `src/lab.js` contain the other Town Square jobs.
 - `src/harbor.js` handles shared travel and progress plus the harbor jobs. `src/park.js` and `src/fair.js` contain the park and fair.
-- `build.cjs` assembles the game from `src/index.html`, the JavaScript, local assets and third-party licenses.
+- `build.cjs` assembles the game from `src/index.html`, the JavaScript, local assets, the asset notice and license texts.
 
 Run `npm run check` to build the standalone file and check its scripts and embedded assets. See the [playtest checklist](docs/playtesting.md) for interaction checks.
 
@@ -54,8 +56,10 @@ Run `npm run check` to build the standalone file and check its scripts and embed
 
 The [GitHub Pages workflow](.github/workflows/pages.yml) checks pull requests to `main`. Pushes to `main` build and publish `dist/`. To redeploy, run the workflow manually on `main`. For a fork, choose **GitHub Actions** in **Settings → Pages**.
 
-## Credits
+## Credits and license
 
-The illustrations were made with image generation. The instrumental loop was created with Sound. The Shwimp characters, illustrations, screenshot and music are separate from the third-party licenses.
+The [MIT license](LICENSE) covers the original game code and the build and check scripts. **The artwork, character designs, gameplay screenshot and music are excluded.** See the [asset notice](NOTICE.md) for details.
+
+The illustrations were made with image generation. The instrumental loop was created with Sound.
 
 [Matter.js 0.20.0](licenses/matter.txt) powers the confetti and flying toys. [Nunito](licenses/nunito.txt) and [Jersey 10](licenses/jersey.txt) provide the lettering. The corresponding license texts are also included in the standalone game.

@@ -59,9 +59,9 @@ fs.writeFileSync(
   'dist/index.html',
   html +
     '\n<!--\n' +
-    ['jersey', 'nunito', 'matter']
-      .map((n) => read('licenses/' + n + '.txt'))
-      .join('\n')
-      .replaceAll('--', '- -') +
+    ['NOTICE.md', 'LICENSE', 'licenses/jersey.txt', 'licenses/nunito.txt', 'licenses/matter.txt']
+      .map(read)
+      .join('\n\n')
+      .replaceAll('-->', '-- >') +
     '\n-->'
 )

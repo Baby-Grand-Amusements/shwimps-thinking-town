@@ -1,6 +1,8 @@
 {
   "name": "shwimps-thinking-town",
+  "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Twelve point-and-click jobs that teach kids computer science through play.",
   "repository": "github:dills122/shwimps-thinking-town",
   "homepage": "https://dills122.github.io/shwimps-thinking-town/",
