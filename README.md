@@ -1,10 +1,10 @@
 # Shwimp’s Thinking Town
 
-**[Play in your browser](https://dills122.github.io/shwimps-thinking-town/)** · [Download for offline play](https://github.com/dills122/shwimps-thinking-town/releases/latest/download/shwimps-thinking-town.html) · [Play guide](docs/play-guide.md) · [Deployment status](https://github.com/dills122/shwimps-thinking-town/actions/workflows/pages.yml)
+**[Play in your browser](https://baby-grand-amusements.github.io/shwimps-thinking-town/)** · [Download for offline play](https://github.com/dills122/shwimps-thinking-town/releases/latest/download/shwimps-thinking-town.html) · [Play guide](docs/play-guide.md) · [Deployment status](https://github.com/dills122/shwimps-thinking-town/actions/workflows/pages.yml)
 
 Can you get a robot to an apple, find a lost duck behind 31 doors, and keep a flying sandwich off a seagull’s head?
 
-[![Shwimp in Town Square, with the factory, bakery, Robot Lab and signs to the fair, park and harbor](docs/gameplay.png)](https://dills122.github.io/shwimps-thinking-town/)
+[![Shwimp in Town Square, with the factory, bakery, Robot Lab and signs to the fair, park and harbor](docs/gameplay.png)](https://baby-grand-amusements.github.io/shwimps-thinking-town/)
 
 A point-and-click game for kids in the style of a computer lab CD-ROM. Across four neighborhoods, 12 jobs and 50 challenges, kids try an idea and see what happens. There’s no timer. A wrong answer is a chance to try again.
 
