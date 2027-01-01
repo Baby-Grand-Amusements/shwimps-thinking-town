@@ -4,7 +4,7 @@ A point-and-click game about learning computer science through play. Visit twelv
 
 ## Play
 
-[Play online](https://dills122.github.io/shwimps-thinking-town/) or open the [offline download](../README.md#offline-play) in a modern browser. The game runs offline. On a phone, try landscape. Music starts with your first click, tap or keypress.
+[Play online](https://baby-grand-amusements.github.io/shwimps-thinking-town/) or open the [offline download](../README.md#offline-play) in a modern browser. The game runs offline. On a phone, try landscape. Music starts with your first click, tap or keypress.
 
 **Start with Show me.** The yellow button opens a short tour of the current neighborhood or job. A pointing hand shows which part of the screen to use. Tap Next or the highlighted area to continue, Back to revisit a step, or Close to return to your game. The tour pauses the puzzle and leaves your choices in place.
 
